@@ -1,0 +1,76 @@
+<?xml version="1.0"?>
+<santos>
+    <santo>
+        <dataInicio>25/12</dataInicio>
+        <dataFim>24/01</dataFim>
+        <santoNome>São José</santoNome>
+        <descricao>Patrono da Igreja Universal, dos trabalhadores e das famílias. Sua festa é celebrada em 19 de março.</descricao>
+    </santo>
+    <santo>
+        <dataInicio>25/01</dataInicio>
+        <dataFim>24/02</dataFim>
+        <santoNome>Santa Teresinha do Menino Jesus</santoNome>
+        <descricao>Padroeira das missões e doutora da Igreja. Conhecida pela "Pequena Via". Sua festa é em 1 de outubro.</descricao>
+    </santo>
+    <santo>
+        <dataInicio>25/02</dataInicio>
+        <dataFim>24/03</dataFim>
+        <santoNome>Santo Antônio de Pádua</santoNome>
+        <descricao>Padroeiro dos pobres, dos objetos perdidos e dos casamentos. Sua festa é em 13 de junho.</descricao>
+    </santo>
+    <santo>
+        <dataInicio>25/03</dataInicio>
+        <dataFim>24/04</dataFim>
+        <santoNome>São Francisco de Assis</santoNome>
+        <descricao>Padroeiro dos animais e da ecologia. Fundador da Ordem Franciscana. Sua festa é em 4 de outubro.</descricao>
+    </santo>
+    <santo>
+        <dataInicio>25/04</dataInicio>
+        <dataFim>24/05</dataFim>
+        <santoNome>Nossa Senhora Aparecida</santoNome>
+        <descricao>Padroeira do Brasil. Sua imagem foi encontrada no Rio Paraíba do Sul. Sua festa é em 12 de outubro.</descricao>
+    </santo>
+    <santo>
+        <dataInicio>25/05</dataInicio>
+        <dataFim>24/06</dataFim>
+        <santoNome>São João Batista</santoNome>
+        <descricao>Precursor de Jesus Cristo. Sua festa é uma das mais populares do calendário junino, em 24 de junho.</descricao>
+    </santo>
+    <santo>
+        <dataInicio>25/06</dataInicio>
+        <dataFim>24/07</dataFim>
+        <santoNome>São Pedro</santoNome>
+        <descricao>O primeiro Papa e guardião das chaves do céu. Sua festa é celebrada em 29 de junho.</descricao>
+    </santo>
+    <santo>
+        <dataInicio>25/07</dataInicio>
+        <dataFim>24/08</dataFim>
+        <santoNome>Santa Rita de Cássia</santoNome>
+        <descricao>Conhecida como a Santa das Causas Impossíveis. Sua festa é em 22 de maio.</descricao>
+    </santo>
+    <santo>
+        <dataInicio>25/08</dataInicio>
+        <dataFim>24/09</dataFim>
+        <santoNome>São Miguel Arcanjo</santoNome>
+        <descricao>Comandante dos exércitos celestiais. Seu nome significa "Quem como Deus?". Sua festa é em 29 de setembro.</descricao>
+    </santo>
+    <santo>
+        <dataInicio>25/09</dataInicio>
+        <dataFim>24/10</dataFim>
+        <santoNome>São Judas Tadeu</santoNome>
+        <descricao>Padroeiro das causas desesperadas e dos aflitos. Sua festa é em 28 de outubro.</descricao>
+    </santo>
+    <santo>
+        <dataInicio>25/10</dataInicio>
+        <dataFim>24/11</dataFim>
+        <santoNome>São Jorge</santoNome>
+        <descricao>Conhecido como o Santo Guerreiro. Sua festa é em 23 de abril.</descricao>
+    </santo>
+    <santo>
+        <dataInicio>25/11</dataInicio>
+        <dataFim>24/12</dataFim>
+        <santoNome>São Bento</santoNome>
+        <descricao>Patrono da Europa e fundador da Ordem dos Beneditinos. Sua festa é em 11 de julho.</descricao>
+    </santo>
+</santos>
+    
